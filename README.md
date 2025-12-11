@@ -1,0 +1,1 @@
+A simple,responsive and beginner-friendly Sweet Bakery website built using HTML and CSS in a single HTML file.This project showcases a modern design with background images,buttons and basic interactivity.
